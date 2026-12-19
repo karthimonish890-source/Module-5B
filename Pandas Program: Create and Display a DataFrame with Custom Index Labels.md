@@ -17,8 +17,23 @@ To create and display a **DataFrame** using the **Pandas** library in Python fro
 ---
 
 ## 💻 Program
-Add code here
+
+```
+import pandas as pd
+
+data = {
+    'Name': ['Arun', 'Bala', 'Kumar'],
+    'Age': [20, 21, 22],
+    'City': ['Chennai', 'Madurai', 'Thanjavur']
+}
+
+df = pd.DataFrame(data, index=['a', 'b', 'c'])
+
+print(df)
+```
 
 ## Output
+<img width="300" height="177" alt="Screenshot 2026-12-19 101900" src="https://github.com/user-attachments/assets/7f1eb98a-d18f-4583-98dd-cf5f4613bc49" />
 
 ## Result
+Thus, the Python program was executed successfully, and the expected output was obtained.
